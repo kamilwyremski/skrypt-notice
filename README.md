@@ -8,3 +8,5 @@ Zobacz też jego następcę, skrypt ogłoszeniowy Notice3
 Demo: https://notice3.itworksbetter.net/
 
 Opis: https://blog.wyremski.pl/skrypt-ogloszeniowy-notice3/
+
+Jeśli ten skrypt okazał się dla Ciebie przydatny, możesz postawić mi wirtualną kawę: https://buymeacoffee.com/kamil.wyremski
